@@ -59,7 +59,7 @@ function App() {
             Inventory
           </p>
           <h1 className="mt-1 bg-linear-to-r from-white to-slate-400 bg-clip-text text-4xl font-bold tracking-tight text-transparent sm:text-5xl">
-            Car Garage
+            My Garage
           </h1>
           <p className="mt-3 max-w-md text-sm leading-relaxed text-slate-400">
             Manage your fleet — add, edit, and track every vehicle in one place.
